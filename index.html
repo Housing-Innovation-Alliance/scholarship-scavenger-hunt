@@ -7,7 +7,11 @@
 <meta name="description" content="University and trade students: take on interactive challenges at the 2027 International Builders’ Show and compete for $25K+ in scholarships. Presented by D.R. Horton and the Housing Innovation Alliance.">
 <meta property="og:title" content="Scholarship Scavenger Hunt | IBS 2027">
 <meta property="og:description" content="Explore. Engage. Earn. Compete for $25K+ in scholarships at the 2027 International Builders’ Show.">
-<meta property="og:image" content="img/student-team-award.jpg">
+<meta property="og:image" content="https://scholarship-scavenger-hunt.netlify.app/img/student-team-award.jpg">
+<meta property="og:image:alt" content="Student team with their award at the International Builders’ Show">
+<meta property="og:url" content="https://scholarship-scavenger-hunt.netlify.app/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23E57725'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='sans-serif' font-size='30' font-weight='700' fill='white'%3E$%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
@@ -36,9 +40,6 @@ html{scroll-behavior:smooth}
 .ssh-btn{transition:box-shadow .18s ease,transform .18s ease,filter .18s ease}
 .ssh-btn:hover,.ssh-btn:focus-visible{box-shadow:0 0 10px 2px rgba(245,138,46,0.6),0 0 18px 4px rgba(245,138,46,0.25),0 6px 14px rgba(0,0,0,0.16)!important;transform:translateY(-2px);filter:brightness(1.08);outline:none}
 .ssh-btn:active{transform:translateY(0)}
-@keyframes ssh-marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-.ssh-track{animation:ssh-marquee 40s linear infinite}
-@media (prefers-reduced-motion: reduce){.ssh-track{animation:none}}
 .ssh-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .ssh-choice{position:relative}
 .ssh-choice input{position:absolute;opacity:0;width:1px;height:1px}
@@ -89,7 +90,7 @@ html{scroll-behavior:smooth}
 <div style="flex: 1 1 400px; max-width: 440px; min-width: 0; position: relative; padding: 24px 0 0">
 <svg aria-hidden="true" viewBox="0 0 64 64" class="ssh-chip" style="position: absolute; bottom: -34px; left: -26px; width: 68px; height: 68px; z-index: 2"><circle cx="32" cy="32" r="30" fill="#5E8C27"></circle><circle cx="32" cy="32" r="27" fill="none" stroke="#ffffff" stroke-width="5" stroke-dasharray="7 7"></circle><circle cx="32" cy="32" r="18" fill="#ffffff"></circle><circle cx="32" cy="32" r="15" fill="#5E8C27"></circle><text x="32" y="39" text-anchor="middle" font-family="Poppins, sans-serif" font-size="19" font-weight="700" fill="#ffffff">$</text></svg>
 <svg aria-hidden="true" viewBox="0 0 64 64" class="ssh-chip ssh-chip-b" style="position: absolute; top: -8px; right: -20px; width: 84px; height: 84px; z-index: 2"><circle cx="32" cy="32" r="30" fill="#E57725"></circle><circle cx="32" cy="32" r="27" fill="none" stroke="#ffffff" stroke-width="5" stroke-dasharray="7 7"></circle><circle cx="32" cy="32" r="18" fill="#ffffff"></circle><circle cx="32" cy="32" r="15" fill="#E57725"></circle><text x="32" y="39" text-anchor="middle" font-family="Poppins, sans-serif" font-size="19" font-weight="700" fill="#ffffff">$</text></svg>
-<div style="position: relative; background: #ffffff; color: #333F48; border-radius: 20px; padding: 0 28px 20px; display: flex; flex-direction: column; gap: 4px; overflow: hidden; box-shadow: 0 24px 48px rgba(0,0,0,0.25)">
+<div style="position: relative; background: #ffffff; color: #333F48; border-radius: 12px; padding: 0 28px 20px; display: flex; flex-direction: column; gap: 4px; overflow: hidden; box-shadow: 0 16px 40px rgba(0,0,0,0.22)">
 <div aria-hidden="true" style="position: absolute; top: 0; left: 32px; width: 96px; height: 6px; z-index: 1; background: #E57725; border-radius: 4px 4px 0 0"></div>
 <div aria-hidden="true" style="position: absolute; top: 0; right: 84px; width: 64px; height: 6px; z-index: 1; background: #8DC63F; border-radius: 4px 4px 0 0"></div>
 <img src="img/student-team-award.jpg" alt="Student team with their award at the International Builders’ Show" style="display: block; width: calc(100% + 56px); margin: 0 -28px 14px; aspect-ratio: 16 / 10; object-fit: cover; object-position: 50% 24.7393%; height: 190px">
@@ -125,39 +126,39 @@ html{scroll-behavior:smooth}
 <div style="display: flex; flex-wrap: wrap; gap: 24px 64px">
 <div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
 
-<h2 id="about-title" style="margin: 0; font-size: 58px; line-height: 1.15; font-weight: 800; color: #0B3A4A; letter-spacing: -1.6px">About the Scholarship <span style="color: #5E8C27">Scavenger Hunt.</span></h2>
+<h2 id="about-title" style="margin: 0; font-size: 58px; line-height: 1.15; font-weight: 800; color: #0B3A4A; letter-spacing: -1.6px">About the Scholarship <span style="color: #5E8C27">Scavenger Hunt</span></h2>
 </div>
-<div style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 16px; font-size: 16px">
+<div style="flex: 1 1 560px; min-width: 0; max-width: 640px; display: flex; flex-direction: column; gap: 16px; font-size: 16px">
 <p style="margin: 0">Presented by D.R. Horton and the Housing Innovation Alliance, in partnership with the Housing Innovation Challenge and Builders FirstSource, the Scholarship Scavenger Hunt is an interactive experience designed to invest in the next generation of homebuilding talent.</p>
 <p style="margin: 0">University and trade students attending the <a href="https://www.buildersshow.com/" target="_blank" rel="noopener" style="color: #B4520F; font-weight: 600">2027 International Builders’ Show</a> will have the opportunity to explore the show floor, discover emerging technologies, connect with industry professionals and complete interactive challenges for a chance to win a share of more than $25,000 in scholarship awards and additional prizes.</p>
 <p style="margin: 0">Whether you’re already pursuing a career in homebuilding or exploring where your skills and interests could take you, this is your opportunity to experience the industry firsthand and build connections that extend well beyond the show.</p>
 </div>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px">
-<img src="img/product-demo.jpg" alt="Student trying a product demo on the show floor" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 16px; display: block">
-<img src="img/exhibit.jpg" alt="Students exploring an exhibit on the show floor" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 16px; display: block">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; width: 100%; max-width: 860px; margin: 0 auto">
+<img src="img/product-demo.jpg" alt="Student trying a product demo on the show floor" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 12px; display: block">
+<img src="img/exhibit.jpg" alt="Students exploring an exhibit on the show floor" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 12px; display: block">
 </div>
 <div style="display: flex; flex-direction: column; gap: 24px">
 <h3 style="margin: 0; font-size: 24px; line-height: 1.2; font-weight: 800; color: #0B3A4A">Why participate?</h3>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px">
-<div style="background: #ffffff; border: 1px solid #E4E6E8; border-top: 5px solid #E57725; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<div style="background: #ffffff; border: 1px solid #E4E6E8; border-top: 5px solid #E57725; border-radius: 12px; overflow: hidden; padding: 28px; display: flex; flex-direction: column; gap: 12px">
 <span style="width: 44px; height: 44px; border-radius: 10px; background: #FCEBDD; color: #B4520F; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4zM17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"></path></svg></span>
-<h4 style="margin: 0; font-size: 18px; line-height: 1.3; font-weight: 700; color: #0B3A4A">Earn Scholarships &amp; Prizes</h4>
+<h4 style="margin: 0; font-size: 18px; line-height: 1.3; font-weight: 700; color: #0B3A4A">Earn scholarships &amp; prizes</h4>
 <p style="margin: 0; font-size: 16px">Compete for a share of more than $25,000 in scholarship awards and dozens of additional prizes to support your educational and professional journey.</p>
 </div>
-<div style="background: #ffffff; border: 1px solid #E4E6E8; border-top: 5px solid #0B3A4A; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<div style="background: #ffffff; border: 1px solid #E4E6E8; border-top: 5px solid #0B3A4A; border-radius: 12px; overflow: hidden; padding: 28px; display: flex; flex-direction: column; gap: 12px">
 <span style="width: 44px; height: 44px; border-radius: 10px; background: #E3ECEF; color: #0B3A4A; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"></path></svg></span>
-<h4 style="margin: 0; font-size: 18px; line-height: 1.3; font-weight: 700; color: #0B3A4A">Discover the Future of Housing</h4>
+<h4 style="margin: 0; font-size: 18px; line-height: 1.3; font-weight: 700; color: #0B3A4A">Discover the future of housing</h4>
 <p style="margin: 0; font-size: 16px">Explore emerging technologies, innovative products and startups that are transforming how homes are designed and built.</p>
 </div>
-<div style="background: #ffffff; border: 1px solid #E4E6E8; border-top: 5px solid #73A533; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<div style="background: #ffffff; border: 1px solid #E4E6E8; border-top: 5px solid #73A533; border-radius: 12px; overflow: hidden; padding: 28px; display: flex; flex-direction: column; gap: 12px">
 <span style="width: 44px; height: 44px; border-radius: 10px; background: #EEF5E6; color: #4E7A1F; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"></circle><circle cx="6" cy="19" r="2"></circle><circle cx="18" cy="19" r="2"></circle><path d="M12 7v5M6 17v-2a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v2"></path></svg></span>
-<h4 style="margin: 0; font-size: 18px; line-height: 1.3; font-weight: 700; color: #0B3A4A">Make Meaningful Connections</h4>
+<h4 style="margin: 0; font-size: 18px; line-height: 1.3; font-weight: 700; color: #0B3A4A">Make meaningful connections</h4>
 <p style="margin: 0; font-size: 16px">Meet homebuilders, entrepreneurs, industry leaders and fellow students from across the country.</p>
 </div>
-<div style="background: #ffffff; border: 1px solid #E4E6E8; border-top: 5px solid #226C81; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<div style="background: #ffffff; border: 1px solid #E4E6E8; border-top: 5px solid #226C81; border-radius: 12px; overflow: hidden; padding: 28px; display: flex; flex-direction: column; gap: 12px">
 <span style="width: 44px; height: 44px; border-radius: 10px; background: #E3EEF1; color: #226C81; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"></rect><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"></path></svg></span>
-<h4 style="margin: 0; font-size: 18px; line-height: 1.3; font-weight: 700; color: #0B3A4A">Jump-Start Your Career</h4>
+<h4 style="margin: 0; font-size: 18px; line-height: 1.3; font-weight: 700; color: #0B3A4A">Jump-start your career</h4>
 <p style="margin: 0; font-size: 16px">Explore career pathways, connect with potential employers and showcase your curiosity, creativity and talent.</p>
 </div>
 </div>
@@ -172,7 +173,7 @@ html{scroll-behavior:smooth}
 <h2 id="how-title" style="margin: 0; font-size: 38px; line-height: 1.1; font-weight: 800; color: #0B3A4A">Explore. Engage. <span style="color: #5E8C27">Earn.</span></h2>
 </div>
 
-<div style="background: #ffffff; border-top: 4px solid #E57725; padding: 40px; display: flex; flex-wrap: wrap; align-items: center; gap: 32px 48px">
+<div style="background: #ffffff; border-top: 4px solid #E57725; border-radius: 12px; overflow: hidden; padding: 40px; display: flex; flex-wrap: wrap; align-items: center; gap: 32px 48px">
 <div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
 <span style="align-self: flex-start; width: 40px; height: 40px; border-radius: 8px; background: #C2531A; color: #ffffff; font-size: 16px; font-weight: 700; display: flex; align-items: center; justify-content: center">01</span>
 <h3 style="margin: 0; font-size: 26px; line-height: 1.2; font-weight: 700; color: #0B3A4A">Explore the show</h3>
@@ -182,10 +183,10 @@ html{scroll-behavior:smooth}
 <li style="display: flex; align-items: flex-start; gap: 10px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" style="flex: 0 0 18px; margin-top: 3px"><circle cx="9" cy="9" r="7.5" fill="none" stroke="#C2531A" stroke-width="1.6"></circle><circle cx="9" cy="9" r="3.2" fill="#C2531A"></circle></svg><span>Meet the innovators transforming how homes are designed and built</span></li>
 </ul>
 </div>
-<div style="flex: 1 1 420px; min-width: 0; position: relative; background: #FDF1E7; border-radius: 16px; padding: 48px 28px; display: flex; justify-content: center" class="ssh-huntwrap">
-<svg aria-hidden="true" viewBox="0 0 64 64" class="ssh-chip" style="position: absolute; top: 16px; left: 16px; width: 52px; height: 52px"><circle cx="32" cy="32" r="30" fill="#E57725"></circle><circle cx="32" cy="32" r="27" fill="none" stroke="#ffffff" stroke-width="5" stroke-dasharray="7 7"></circle><circle cx="32" cy="32" r="18" fill="#ffffff"></circle><circle cx="32" cy="32" r="15" fill="#E57725"></circle><text x="32" y="39" text-anchor="middle" font-family="Poppins, sans-serif" font-size="19" font-weight="700" fill="#ffffff">$</text></svg>
-<svg aria-hidden="true" viewBox="0 0 64 64" class="ssh-chip ssh-chip-b" style="position: absolute; bottom: 16px; right: 16px; width: 44px; height: 44px"><circle cx="32" cy="32" r="30" fill="#5E8C27"></circle><circle cx="32" cy="32" r="27" fill="none" stroke="#ffffff" stroke-width="5" stroke-dasharray="7 7"></circle><circle cx="32" cy="32" r="18" fill="#ffffff"></circle><circle cx="32" cy="32" r="15" fill="#5E8C27"></circle><text x="32" y="39" text-anchor="middle" font-family="Poppins, sans-serif" font-size="19" font-weight="700" fill="#ffffff">$</text></svg>
-<div style="position: relative; width: 100%; max-width: 400px; background: #ffffff; border: 1px solid #E4E6E8; border-radius: 16px; padding: 22px 22px 18px; box-shadow: 0 20px 40px rgba(11,58,74,0.18); display: flex; flex-direction: column; gap: 12px">
+<div style="flex: 1 1 420px; min-width: 0; position: relative; background: #FDF1E7; border-radius: 12px; padding: 48px 28px; display: flex; justify-content: center" class="ssh-huntwrap">
+
+
+<div style="position: relative; width: 100%; max-width: 400px; background: #ffffff; border: 1px solid #E4E6E8; border-radius: 12px; padding: 22px 22px 18px; box-shadow: 0 20px 40px rgba(11,58,74,0.18); display: flex; flex-direction: column; gap: 12px">
 <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 12px">
 <h4 style="margin: 0; font-size: 18px; font-weight: 700; color: #0B3A4A">Your hunt list</h4>
 <span style="font-size: 16px; font-weight: 600; color: #4A535B"><span id="ssh-done">1</span> / 4</span>
@@ -230,8 +231,8 @@ html{scroll-behavior:smooth}
 </div>
 </div>
 
-<div style="background: #ffffff; border-top: 4px solid #226C81; padding: 40px; display: flex; flex-wrap: wrap; align-items: center; gap: 32px 48px">
-<div style="flex: 1 1 420px; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<div style="background: #ffffff; border-top: 4px solid #226C81; border-radius: 12px; overflow: hidden; padding: 40px; display: flex; flex-wrap: wrap; align-items: center; gap: 32px 48px">
+<div style="flex: 0 1 360px; max-width: 360px; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 0 auto">
 <img src="img/industry-meet.jpg" alt="Student meeting an industry professional at the show" style="width: 100%; aspect-ratio: 8 / 9; object-fit: cover; border-radius: 12px; display: block">
 <img src="img/students-event.jpg" alt="Students together at a Builders’ Show event" style="width: 100%; aspect-ratio: 8 / 9; object-fit: cover; border-radius: 12px; display: block">
 </div>
@@ -247,7 +248,7 @@ html{scroll-behavior:smooth}
 </div>
 </div>
 
-<div style="background: #ffffff; border-top: 4px solid #73A533; padding: 40px; display: flex; flex-wrap: wrap; align-items: center; gap: 32px 48px">
+<div style="background: #ffffff; border-top: 4px solid #73A533; border-radius: 12px; overflow: hidden; padding: 40px; display: flex; flex-wrap: wrap; align-items: center; gap: 32px 48px">
 <div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
 <span style="align-self: flex-start; width: 40px; height: 40px; border-radius: 8px; background: #4E7A1F; color: #ffffff; font-size: 16px; font-weight: 700; display: flex; align-items: center; justify-content: center">03</span>
 <h3 style="margin: 0; font-size: 26px; line-height: 1.2; font-weight: 700; color: #0B3A4A">Earn scholarships</h3>
@@ -257,42 +258,27 @@ html{scroll-behavior:smooth}
 <li style="display: flex; align-items: flex-start; gap: 10px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" style="flex: 0 0 18px; margin-top: 3px"><circle cx="9" cy="9" r="7.5" fill="none" stroke="#4E7A1F" stroke-width="1.6"></circle><circle cx="9" cy="9" r="3.2" fill="#4E7A1F"></circle></svg><span>Winners recognized on stage at IBS and the Housing Innovation Summit in October 2027</span></li>
 </ul>
 </div>
-<div style="flex: 1 1 420px; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<div style="flex: 0 1 360px; max-width: 360px; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 0 auto">
 <img src="img/on-stage.jpg" alt="Students recognized on stage at the Builders’ Show" style="width: 100%; aspect-ratio: 8 / 9; object-fit: cover; border-radius: 12px; display: block">
 <img src="img/student-team-award.jpg" alt="Student team with their award at the International Builders’ Show" style="width: 100%; aspect-ratio: 8 / 9; object-fit: cover; border-radius: 12px; display: block">
 </div>
 </div>
 
-<div style="background: #0B3A4A; color: #ffffff; border-radius: 16px; padding: 32px 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px">
-<div style="flex: 1 1 520px; min-width: 0; display: flex; align-items: center; gap: 20px">
-<svg aria-hidden="true" viewBox="0 0 64 64" class="ssh-chip" style="flex: 0 0 56px; width: 56px; height: 56px"><circle cx="32" cy="32" r="30" fill="#E57725"></circle><circle cx="32" cy="32" r="27" fill="none" stroke="#ffffff" stroke-width="5" stroke-dasharray="7 7"></circle><circle cx="32" cy="32" r="18" fill="#ffffff"></circle><circle cx="32" cy="32" r="15" fill="#E57725"></circle><text x="32" y="39" text-anchor="middle" font-family="Poppins, sans-serif" font-size="19" font-weight="700" fill="#ffffff">$</text></svg>
-<p style="margin: 0; font-size: 18px; line-height: 1.45; font-weight: 600">Register your interest to receive program details, registration information and updates leading up to the Builders’ Show.</p>
-</div>
-<a href="#interest-form" class="ssh-btn" style="text-decoration: none; background: #C2531A; color: #ffffff; font-size: 16px; font-weight: 700; padding: 12px 26px; border-radius: 999px; min-height: 48px; display: inline-flex; align-items: center; gap: 8px; white-space: nowrap">Register Your Interest <span aria-hidden="true">→</span></a>
-</div>
 </div>
 </section>
 
-<div aria-hidden="true" style="background: #C2531A; color: #ffffff; overflow: hidden; padding: 14px 0">
-<div class="ssh-track" style="display: flex; width: max-content; gap: 40px; font-size: 16px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; white-space: nowrap">
-<span>Explore the show</span><span>•</span><span>Engage with the industry</span><span>•</span><span>Earn scholarships</span><span>•</span><span>$25,000+ in awards</span><span>•</span>
-<span>Explore the show</span><span>•</span><span>Engage with the industry</span><span>•</span><span>Earn scholarships</span><span>•</span><span>$25,000+ in awards</span><span>•</span>
-<span>Explore the show</span><span>•</span><span>Engage with the industry</span><span>•</span><span>Earn scholarships</span><span>•</span><span>$25,000+ in awards</span><span>•</span>
-<span>Explore the show</span><span>•</span><span>Engage with the industry</span><span>•</span><span>Earn scholarships</span><span>•</span><span>$25,000+ in awards</span><span>•</span>
-</div>
-</div>
 
 <section id="interest-form" aria-labelledby="form-title" style="position: relative; overflow: hidden; color: #ffffff; background-color: #0B3A4A; background-image: radial-gradient(rgba(255,255,255,0.10) 1.2px, transparent 1.6px), radial-gradient(ellipse 60% 80% at 12% 22%, #23637A 0%, rgba(11,58,74,0) 72%), linear-gradient(180deg, #0E4357 0%, #0B3A4A 60%, #0A3443 100%); background-size: 26px 26px, 100% 100%, 100% 100%">
 <svg aria-hidden="true" viewBox="0 0 1440 220" preserveAspectRatio="none" style="position: absolute; left: 0; bottom: 24px; width: 100%; height: 220px; pointer-events: none; overflow: visible"><path d="M-30 60 C120 70 330 40 520 90 C710 140 860 200 1060 170 C1260 140 1380 110 1470 120" fill="none" stroke="#8DC63F" stroke-opacity="0.65" stroke-width="4" stroke-dasharray="0.1 14" stroke-linecap="round" vector-effect="non-scaling-stroke"></path></svg>
-<svg aria-hidden="true" viewBox="0 0 64 64" class="ssh-chip" style="position: absolute; bottom: 56px; left: 5%; width: 60px; height: 60px; z-index: 1"><circle cx="32" cy="32" r="30" fill="#5E8C27"></circle><circle cx="32" cy="32" r="27" fill="none" stroke="#ffffff" stroke-width="5" stroke-dasharray="7 7"></circle><circle cx="32" cy="32" r="18" fill="#ffffff"></circle><circle cx="32" cy="32" r="15" fill="#5E8C27"></circle><text x="32" y="39" text-anchor="middle" font-family="Poppins, sans-serif" font-size="19" font-weight="700" fill="#ffffff">$</text></svg>
-<svg aria-hidden="true" viewBox="0 0 64 64" class="ssh-chip ssh-chip-b" style="position: absolute; top: 56px; right: 6%; width: 72px; height: 72px; z-index: 3"><circle cx="32" cy="32" r="30" fill="#E57725"></circle><circle cx="32" cy="32" r="27" fill="none" stroke="#ffffff" stroke-width="5" stroke-dasharray="7 7"></circle><circle cx="32" cy="32" r="18" fill="#ffffff"></circle><circle cx="32" cy="32" r="15" fill="#E57725"></circle><text x="32" y="39" text-anchor="middle" font-family="Poppins, sans-serif" font-size="19" font-weight="700" fill="#ffffff">$</text></svg>
+
+
 <div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 96px 32px; display: flex; flex-wrap: wrap; gap: 40px 64px; align-items: flex-start">
 <div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
 <span style="align-self: flex-start; background: #C2531A; color: #ffffff; font-size: 15px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; padding: 5px 12px">Register interest</span>
-<h2 id="form-title" style="margin: 0; font-size: 42px; line-height: 1.08; font-weight: 800">Your Future in Homebuilding <span style="color: #8DC63F">Starts Here.</span></h2>
+<h2 id="form-title" style="margin: 0; font-size: 42px; line-height: 1.08; font-weight: 800">Your future in homebuilding <span style="color: #8DC63F">starts here</span></h2>
 <p style="margin: 0; font-size: 17px; color: #D3E1E6">Interested in participating in the 2027 Scholarship Scavenger Hunt? Complete the interest form to receive more information about the opportunity, including how to participate, scholarship and prize details, and important program updates.</p>
 </div>
-<div style="flex: 1 1 520px; min-width: 0; position: relative; background: #ffffff; color: #333F48; border-radius: 16px; padding: 36px; box-shadow: 0 24px 48px rgba(0,0,0,0.25)">
+<div style="flex: 1 1 520px; min-width: 0; position: relative; background: #ffffff; color: #333F48; border-radius: 12px; padding: 36px; box-shadow: 0 16px 40px rgba(0,0,0,0.22)">
 <div aria-hidden="true" style="position: absolute; top: -6px; left: 36px; width: 96px; height: 6px; background: #E57725; border-radius: 4px 4px 0 0"></div>
 <form id="ssh-form" name="scholarship-interest" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field" aria-labelledby="intake-title" style="display: flex; flex-direction: column; gap: 18px">
 <input type="hidden" name="form-name" value="scholarship-interest">
@@ -349,7 +335,7 @@ html{scroll-behavior:smooth}
 </form>
 <div id="ssh-thanks" class="ssh-hide" role="status" tabindex="-1" style="display: flex; flex-direction: column; gap: 16px; padding: 24px 0; outline: none">
 <svg aria-hidden="true" viewBox="0 0 64 64" style="width: 72px; height: 72px"><circle cx="32" cy="32" r="30" fill="#5E8C27"></circle><circle cx="32" cy="32" r="27" fill="none" stroke="#ffffff" stroke-width="5" stroke-dasharray="7 7"></circle><circle cx="32" cy="32" r="18" fill="#ffffff"></circle><path d="M24 32.5l5.5 5.5L41 26.5" fill="none" stroke="#5E8C27" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-<h3 style="margin: 0; font-size: 28px; line-height: 1.2; font-weight: 800; color: #0B3A4A">You’re on the List!</h3>
+<h3 style="margin: 0; font-size: 28px; line-height: 1.2; font-weight: 800; color: #0B3A4A">You’re on the list!</h3>
 <p style="margin: 0; font-size: 16px">Thank you for your interest in the 2027 Scholarship Scavenger Hunt!</p>
 <p style="margin: 0; font-size: 16px">Stay tuned for more information on how to participate, scholarship and prize opportunities, and what to expect at the International Builders’ Show.</p>
 <p style="margin: 0; font-size: 16px">We look forward to helping you discover what’s possible in the future of homebuilding!</p>
@@ -363,30 +349,30 @@ html{scroll-behavior:smooth}
 <div style="max-width: 1240px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 40px">
 <div style="display: flex; flex-direction: column; gap: 16px">
 
-<h2 id="partners-title" style="margin: 0; font-size: 38px; line-height: 1.15; font-weight: 800; color: #0B3A4A; max-width: 900px">Investing in the Next Generation of <span style="color: #5E8C27">Homebuilding Talent.</span></h2>
+<h2 id="partners-title" style="margin: 0; font-size: 38px; line-height: 1.15; font-weight: 800; color: #0B3A4A; max-width: 900px">Investing in the next generation of <span style="color: #5E8C27">homebuilding talent</span></h2>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px">
-<div style="border: 1px solid #E4E6E8; border-top: 5px solid #E57725; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<div style="border: 1px solid #E4E6E8; border-top: 5px solid #E57725; border-radius: 12px; overflow: hidden; padding: 28px; display: flex; flex-direction: column; gap: 14px">
 <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #4A535B">Presented by</span>
-<div style="height: 60px; display: flex; align-items: center"><img src="img/dr-horton-logo.png" alt="D.R. Horton" style="max-height: 52px; max-width: 100%; width: auto; display: block"></div>
+<h3 style="margin: 0; font-size: 19px; line-height: 1.3; font-weight: 700; color: #0B3A4A">D.R. Horton</h3>
 <p style="margin: 0; font-size: 16px; flex: 1">America’s builder. Since 2002, more people have chosen D.R. Horton than any other builder. “We build people too.”</p>
 <a href="https://www.drhorton.com/" style="font-weight: 700; text-decoration: none">Visit drhorton.com →</a>
 </div>
-<div style="border: 1px solid #E4E6E8; border-top: 5px solid #0B3A4A; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<div style="border: 1px solid #E4E6E8; border-top: 5px solid #0B3A4A; border-radius: 12px; overflow: hidden; padding: 28px; display: flex; flex-direction: column; gap: 14px">
 <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #4A535B">Presented by</span>
-<div style="height: 60px; display: flex; align-items: center"><img src="img/hia-logo.png" alt="Housing Innovation Alliance" style="max-height: 52px; max-width: 100%; width: auto; display: block"></div>
+<h3 style="margin: 0; font-size: 19px; line-height: 1.3; font-weight: 700; color: #0B3A4A">Housing Innovation Alliance</h3>
 <p style="margin: 0; font-size: 16px; flex: 1">A national, industry-led innovation platform transforming how homes are designed, built, financed and delivered.</p>
 <a href="https://housinginnovationalliance.com/" style="font-weight: 700; text-decoration: none">Visit the Alliance →</a>
 </div>
-<div style="border: 1px solid #E4E6E8; border-top: 5px solid #73A533; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<div style="border: 1px solid #E4E6E8; border-top: 5px solid #73A533; border-radius: 12px; overflow: hidden; padding: 28px; display: flex; flex-direction: column; gap: 14px">
 <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #4A535B">In partnership with</span>
-<div style="height: 60px; display: flex; align-items: center"><img src="img/hic-logo.png" alt="Housing Innovation Challenge" style="max-height: 52px; max-width: 100%; width: auto; display: block"></div>
+<h3 style="margin: 0; font-size: 19px; line-height: 1.3; font-weight: 700; color: #0B3A4A">Housing Innovation Challenge</h3>
 <p style="margin: 0; font-size: 16px; flex: 1">A 10-year national design-build initiative bringing universities and industry together to build innovative, attainable homes.</p>
 <a href="https://www.hic.live/" style="font-weight: 700; text-decoration: none">Visit hic.live →</a>
 </div>
-<div style="border: 1px solid #E4E6E8; border-top: 5px solid #226C81; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<div style="border: 1px solid #E4E6E8; border-top: 5px solid #226C81; border-radius: 12px; overflow: hidden; padding: 28px; display: flex; flex-direction: column; gap: 14px">
 <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #4A535B">In partnership with</span>
-<div style="height: 60px; display: flex; align-items: center"><img src="img/builders-firstsource-logo.png" alt="Builders FirstSource" style="max-height: 46px; max-width: 100%; width: auto; display: block"></div>
+<h3 style="margin: 0; font-size: 19px; line-height: 1.3; font-weight: 700; color: #0B3A4A">Builders FirstSource</h3>
 <p style="margin: 0; font-size: 16px; flex: 1">The largest U.S. supplier of building products, prefabricated components and value-added services for homebuilders.</p>
 <a href="https://www.bldr.com/" style="font-weight: 700; text-decoration: none">Visit bldr.com →</a>
 </div>
