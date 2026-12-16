@@ -48,6 +48,7 @@ html{scroll-behavior:smooth}
 @media (min-width:1200px){.ssh-prizecard{margin-right:clamp(24px,4vw,64px)}}@media (max-width:600px){.ssh-perks{grid-template-columns:1fr!important}.ssh-herocta{font-size:18px!important;padding:18px 28px!important;white-space:nowrap}#hero-title{font-size:42px!important}#how-it-works>div>div{padding:24px!important}.ssh-huntwrap{padding:40px 8px 32px!important}#interest-form>div>div:last-child{padding:24px!important}#about-title{font-size:34px!important}#form-title{font-size:34px!important}}
 .ssh-pc-a{grid-column:span 3}.ssh-pc-b{grid-column:span 2}
 @media (max-width:900px){.ssh-pgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.ssh-pc-a,.ssh-pc-b{grid-column:span 1}.ssh-pc-b:last-child{grid-column:span 2}}
+@media (max-width:900px){.ssh-map{flex-direction:column;align-items:flex-start!important;gap:14px!important}.ssh-map-div{display:none}}
 @media (max-width:600px){.ssh-pgrid{grid-template-columns:1fr!important}.ssh-pc-b:last-child{grid-column:span 1}}
 </style>
 </head>
@@ -342,7 +343,7 @@ html{scroll-behavior:smooth}
 </section>
 
 <section id="partners" aria-labelledby="partners-title">
-<div style="max-width: 1240px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 40px">
+<div style="max-width: 1240px; margin: 0 auto; padding: 96px 32px 48px; display: flex; flex-direction: column; gap: 40px">
 <div style="display: flex; flex-direction: column; gap: 16px">
 
 <h2 id="partners-title" style="margin: 0; font-size: 38px; line-height: 1.15; font-weight: 800; color: #0B3A4A">Investing in the next generation of <span style="color: #5E8C27">homebuilding talent</span></h2>
@@ -380,6 +381,20 @@ html{scroll-behavior:smooth}
 <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4A535B; flex: 1">A 10-year national design-build initiative bringing universities and industry together to build innovative, attainable homes.</p>
 <a href="https://www.hic.live/" style="font-size: 15px; font-weight: 700; text-decoration: none">Visit hic.live →</a>
 </div>
+</div>
+</div>
+</section>
+
+<section id="find-training" aria-labelledby="map-title">
+<div style="max-width: 1240px; margin: 0 auto; padding: 0 32px 80px">
+<div class="ssh-map" style="background: #F4F6F7; border: 1px solid #E4E6E8; border-radius: 12px; padding: 22px 28px; display: flex; align-items: center; gap: 24px">
+<a href="https://www.constructionskillsmap.org/" target="_blank" rel="noopener" style="flex: 0 0 auto; display: block"><img src="img/construction-skills-map-logo.png" alt="Construction Skills Map" width="900" height="192" style="display: block; height: 40px; width: auto; mix-blend-mode: multiply"></a>
+<span class="ssh-map-div" aria-hidden="true" style="flex: 0 0 1px; align-self: stretch; background: #D5DADD"></span>
+<div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 2px">
+<h2 id="map-title" style="margin: 0; font-size: 16px; line-height: 1.35; font-weight: 700; color: #0B3A4A">Find your path into construction</h2>
+<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #4A535B">Discover 3,000+ verified construction and skilled trades training programs nationwide. Search by location, trade, or credential to find the right program for you.</p>
+</div>
+<a href="https://www.constructionskillsmap.org/" target="_blank" rel="noopener" style="flex: 0 0 auto; font-size: 14px; font-weight: 700; text-decoration: none; white-space: nowrap; padding: 9px 18px; border: 1.5px solid currentColor; border-radius: 999px">Explore the map <span aria-hidden="true">→</span></a>
 </div>
 </div>
 </section>
