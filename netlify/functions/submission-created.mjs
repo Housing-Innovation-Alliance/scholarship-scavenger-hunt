@@ -11,11 +11,21 @@ const COLUMNS = {
   lastName: "text_mma2fqj2",
   email: "email_mma2atxd",
   institution: "text_mma2vk73",
-  studentType: "color_mma2wk8v",
-  nahbMember: "color_mma2dm13",
+  educationLevel: "color_mma2wk8v",
   attendingIbs: "color_mma2mevc",
   submittedAt: "date_mma2r9na",
 };
+
+// These must match the answer choices on the monday.com board exactly.
+const EDUCATION_LEVELS = [
+  "High School",
+  "Trade / Technical School",
+  "Two-Year College / Community College",
+  "Four-Year College / University",
+  "Graduate School",
+  "Other",
+];
+const IBS_ANSWERS = ["Yes", "No", "Not sure yet"];
 
 const clean = (v, max = 200) => String(v ?? "").replace(/\s+/g, " ").trim().slice(0, max);
 const pick = (v, allowed) => (allowed.includes(clean(v)) ? clean(v) : null);
@@ -37,11 +47,9 @@ export function buildItem(payload) {
   };
   if (email) values[COLUMNS.email] = { email, text: email };
 
-  const studentType = pick(d.student_type, ["University", "Trades"]);
-  const nahb = pick(d.nahb_chapter_member, ["Yes", "No"]);
-  const ibs = pick(d.attending_ibs, ["Yes", "No"]);
-  if (studentType) values[COLUMNS.studentType] = { label: studentType };
-  if (nahb) values[COLUMNS.nahbMember] = { label: nahb };
+  const education = pick(d.education_level, EDUCATION_LEVELS);
+  const ibs = pick(d.attending_ibs, IBS_ANSWERS);
+  if (education) values[COLUMNS.educationLevel] = { label: education };
   if (ibs) values[COLUMNS.attendingIbs] = { label: ibs };
 
   return { name: clean(`${first} ${last}`) || email || "Website sign-up", values };
